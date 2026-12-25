@@ -1,4 +1,3 @@
-<h2 data-importer="text" align="left">Hey there! 👋</h2>
 
 ###
 ###
