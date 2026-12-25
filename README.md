@@ -1,9 +1,6 @@
 <h2 data-importer="text" align="left">Hey there! 👋</h2>
 
 ###
-
-<p data-importer="text" align="left">Hi! I'm Arthur, a Computer Science student passionate about technology, software development, and problem-solving.<br><br>I'm constantly learning and exploring new technologies, building personal projects, and improving my programming skills.<br><br>🎓 Computer Science student at UNICAP.<br><br>💻 Interested in software development and programming.<br><br>🚀 Building personal projects and turning ideas into reality.<br><br>📚 Always learning something new and looking for new challenges.</p>
-
 ###
 
 <div data-importer="techs" align="center">
